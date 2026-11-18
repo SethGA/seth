@@ -164,6 +164,10 @@ The World Behind the World
 
 BOOM: Bubbles and the End of Stagnation — *with Tobias Huber*
 
+# Thomas Hobbes
+
+Leviathan
+
 # Franz Kafka
 
 Metamorphosis
