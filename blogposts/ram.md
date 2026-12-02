@@ -1,7 +1,7 @@
 ---
 title: Defend your RAM
 subtitle: The world has write-access to your mind
-date: Jan 2025
+date: January 2025
 visibility: public
 ---
 

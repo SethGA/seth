@@ -1,7 +1,7 @@
 ---
 title: CUCAI
 subtitle: Running a national-scale conference
-date: Mar 2025
+date: March 2025
 visibility: public
 ---
 
