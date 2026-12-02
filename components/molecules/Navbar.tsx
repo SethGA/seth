@@ -2,6 +2,7 @@
 
 import React from 'react';
 
+import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 const Navbar = () => {
@@ -18,7 +19,7 @@ const Navbar = () => {
     const isActive = pathname.endsWith(href);
 
     return (
-      <a
+      <Link
         className={`h-fit w-fit rounded-md px-4 py-[6px] transition-all first:rounded-l-[18px] first:rounded-r-lg last:rounded-r-[18px] hover:opacity-75 active:bg-white/10 active:drop-shadow-[0_0_5px_rgb(255_255_255_/_80%)] active:[text-shadow:_0_0_5px_rgb(255_255_255_/_10%)] ${
           isActive
             ? 'bg-white/10 drop-shadow-[0_0_5px_rgb(255_255_255_/_80%)] [text-shadow:_0_0_5px_rgb(255_255_255_/_10%)]'
@@ -28,7 +29,7 @@ const Navbar = () => {
         target={target}
       >
         {children}
-      </a>
+      </Link>
     );
   };
 

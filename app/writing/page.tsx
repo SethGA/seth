@@ -12,7 +12,8 @@ export async function generateMetadata(
   return {
     metadataBase: new URL('https://www.sethgriefalbert.com'),
     title: 'Seth Grief-Albert - Writing',
-    description: '...',
+    description:
+      'Seth Grief-Albert: about and writing.',
   };
 }
 

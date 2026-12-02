@@ -8,17 +8,19 @@ import './globals.css';
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.sethgriefalbert.com'),
   title: 'Seth Grief-Albert - About',
-  description: '...',
+  description:
+    'Seth Grief-Albert: about and writing.',
   openGraph: {
     title: 'Seth Grief-Albert - About',
-    description: '...',
+    description:
+    'Seth Grief-Albert: about and writing.',
     url: 'https://www.sethgriefalbert.com',
     siteName: 'Seth Grief-Albert',
     images: [
       {
-        url: 'https://github.com/SethGA/seth/blob/main/public/bell.png',
-        width: 1200,
-        height: 630,
+        url: '/bell.jpg',
+        width: 1181,
+        height: 860,
       },
     ],
     locale: 'en_US',

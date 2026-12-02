@@ -43,24 +43,9 @@ export async function generateMetadata(
     title: `${title} | Seth Grief-Albert - Writing`,
     description: subtitle,
     openGraph: {
-      images: [
-        {
-          url: `/api/og?title=${title}&date=${date}&visibility=${visibility}`,
-          width: 2160,
-          height: 1080,
-          alt: `${title} | ${subtitle}`,
-        },
-      ],
-    },
-    twitter: {
-      images: [
-        {
-          url: `/api/og?title=${title}&date=${date}&visibility=${visibility}`,
-          width: 2160,
-          height: 1080,
-          alt: `${title} | ${subtitle}`,
-        },
-      ],
+      title: `${title} | Seth Grief-Albert`,
+      description: subtitle,
+      images: [{ url: '/bell.jpg', width: 1181, height: 860 }],
     },
   };
 }

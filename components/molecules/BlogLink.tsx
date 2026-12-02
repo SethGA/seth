@@ -1,12 +1,14 @@
 import React from 'react';
 
+import Link from 'next/link';
+
 import CustomLink from '../ui/custom-link';
 
 import { PostMetadata } from '@/lib/hooks/getPostMetadata';
 
 const BlogLink = (props: PostMetadata) => {
   return (
-    <a
+    <Link
       className="flex h-fit w-full max-w-[716px] flex-col self-center rounded-md p-2 font-light transition-colors duration-200 ease-in-out hover:bg-u-950"
       href={`/writing/${props.slug}`}
     >
@@ -21,7 +23,7 @@ const BlogLink = (props: PostMetadata) => {
         <p className="whitespace-nowrap break-keep text-u-300">{props.date}</p>
       </div>
       <p className="leading-tight text-u-300">{props.subtitle}</p>
-    </a>
+    </Link>
   );
 };
 

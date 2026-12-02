@@ -15,8 +15,8 @@ const PostPage = () => {
         </p>
         <IconBar className="!mb-1" />
         <figure className="w-full max-w-[700px] md:flex md:min-h-0 md:flex-col">
-          <img src="/bell.png" className="w-full md:min-h-0 md:object-contain md:object-left" />
-          <figcaption className="text-sm text-gray-500 mt-3">
+          <img src="/bell.jpg" alt="A man looking out a large window at Bell Telephone Laboratories, 1942" width={1181} height={860} className="w-full md:min-h-0 md:object-contain md:object-center" />
+          <figcaption className="text-sm text-gray-500 mt-3 md:text-center">
             Bell Telephone Laboratories | May 1942
           </figcaption>
           <div className="p-2"></div>
