@@ -1,6 +1,6 @@
 ---
 title: Statement of Purpose
-subtitle: When, and at what level, can human behaviour be predicted?
+subtitle: Human simulation in the open
 date: December 2026
 visibility: public
 ---
